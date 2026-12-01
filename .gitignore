@@ -4,3 +4,4 @@ dist
 *.apk
 .base-ast*
 .claude/
+avatar-drafts/
